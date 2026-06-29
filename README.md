@@ -1,2 +1,0 @@
-# TrabalhoBlog
-Animais Nativos Brasileiros.
